@@ -18,5 +18,19 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(Eigen)
 
-add_executable(neural_network_backprop main.cpp)
+add_executable(neural_network_backprop main.cpp
+        src/NeuralNetwork.cpp
+        src/NeuralNetwork.hpp
+        src/ILossFunction.hpp
+        src/BinaryCrossEntropy.cpp
+        src/BinaryCrossEntropy.hpp
+        src/Linear.cpp
+        src/Linear.hpp
+        src/Activation.cpp
+        src/Activation.hpp
+        src/IActivationFunction.hpp
+        src/Sigmoid.cpp
+        src/Sigmoid.hpp
+        src/ILayer.hpp
+)
 target_link_libraries(neural_network_backprop PRIVATE Eigen3::Eigen)
